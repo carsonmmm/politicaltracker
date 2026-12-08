@@ -868,7 +868,7 @@
         {
           "name": "Polymarket market listing",
           "url": "https://polymarket.com/event/new-york-governor-election-nassau-county-winner",
-          "note": "highest-priced R in market; 1% at import"
+          "note": "highest-priced R in market; 0% at import"
         },
         {
           "name": "Wikipedia",
@@ -2676,5 +2676,5 @@
     }
   ],
   "moments": [],
-  "imported_at": "2026-12-08T02:02:02.393Z"
+  "imported_at": "2026-12-08T18:30:05.982Z"
 }
