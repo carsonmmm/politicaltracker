@@ -1,4 +1,4 @@
-# Import report — 2026-12-21T15:26:35.650Z
+# Import report — 2026-12-22T00:38:11.132Z
 
 Polymarket: 1 races with a winner market.
 Incumbents marked from VoteView: 24
@@ -11,7 +11,7 @@ Senate baseline from senate.gov: 100 senators; not up: D 32, R 31, I 2.
 
 Names skipped because no source gave a party (2):
 - G-CA: "Julieta Ramírez Padilla" 64% — no party label
-- G-CA: "Ismael Burgueño Ruiz" 18% — no party label
+- G-CA: "Ismael Burgueño Ruiz" 16% — no party label
 
 Market vs. Wikipedia disagreements (152):
 - S-AK: Wikipedia lists Mary Peltola (D); the market does not
