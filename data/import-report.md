@@ -1,4 +1,4 @@
-# Import report — 2026-12-26T05:55:27.420Z
+# Import report — 2026-12-26T13:06:40.981Z
 
 Polymarket: 1 races with a winner market.
 Incumbents marked from VoteView: 24
